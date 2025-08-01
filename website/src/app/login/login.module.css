@@ -1,0 +1,71 @@
+.mainDiv{
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.containerDiv{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+}
+
+.containerDiv h1{
+    font-size: 50px;
+    font-weight: 500;
+    margin: 50px 0px;
+}
+
+.loginBox{
+    width: 100%;
+    padding: 50px 50px;
+    padding-bottom: 30px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(#5d179a, #3d006f);
+}
+
+.inputBox{
+    border: 1px solid #6e6e8a;
+    width: 70%;
+    border-radius: 10px;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.inputBox input{
+    border: none;
+    width: 95%;
+    background-color: transparent;
+    color: #fff;
+    padding: 20px;
+    font-size: 20px;
+    outline: none;
+
+}
+
+.containerDiv button{
+    width: 200px;
+    padding: 20px;
+    font-size: 25px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    margin-top: 20px;
+    font-weight: 500;
+    background-image: linear-gradient(#8e2de2,#4a00e0);
+}
+
+.containerDiv button:hover{
+    cursor: pointer;
+    background-image: linear-gradient(#510099,#310093);
+    color: #a9a9bd;
+}
